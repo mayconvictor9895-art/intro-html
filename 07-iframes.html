@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iframes</title>
+</head>
+
+<body>
+    <h1>Conhecendo o elemento iframe</h1>
+    <p>O elemento <code>&lt;iframe&gt;</code> - permite incorporar (embed - trazer um recurso de fora para dentro) outra
+        página <strong>HTML</strong> dentro da página atual </p>
+
+    <h2>Criando iframe do Youtube</h2>
+
+    <iframe width="460" height="215" src="https://www.youtube.com/embed/ez6Jm6RmzVE?si=mTxLPL_e1y1UWJm0"
+        title="YouTube video player"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    <h2> Adicionando um frame do maps</h2>
+    <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14629.21165351844!2d-46.54123959377548!3d-23.557561911226102!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5df09b1d1bad%3A0x8e9df122bbab4304!2sAv.%20Dezenove%20de%20Janeiro%2C%20759%20-%20Vila%20Carr%C3%A3o%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2003449-000!5e0!3m2!1spt-BR!2sbr!4v1780966838142!5m2!1spt-BR!2sbr"
+        width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <hr>
+
+    <h2>Exemplo com página interna</h2>
+
+    <iframe src="04-Imagens.html" frameborder="0" width="700" height="800"></iframe>
+
+    <hr>
+    <h2>Galeria de imagens com iframe</h2>
+
+    <iframe src="assets/massa-lisa.jpg" width="600" height="400" name="meuFrame"></iframe>
+    
+    <a href="assets/bolo-de-baunilha.jpg" target="meuFrame">imagem 1</a> 
+    <a href="assets/neymar-imagem.jpg" target="meuFrame">imagem 2</a>
+    <a href="assets/prédios-foto.jpg" target="meuFrame">imagem 3</a>
+
+</body>
+
+</html>

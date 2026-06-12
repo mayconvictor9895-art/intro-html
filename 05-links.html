@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conhecendo links HTML </title>
+</head>
+
+    <body>
+
+        <h1>Conhecendo o elemento de navegação</h1>
+        <hr>
+        <h2>Elemento (a)</h2>
+        <p>Um link é um elemento que permite navegar de uma <strong>página</strong>, <strong>documento</strong> ou <strong>recurso</strong> para outro</p>
+
+        <p>No HTML, a gente usa os links para:</p>
+        <ul>
+            <li>Abrir um site <em>externo</em></li>
+            <li>Levar o usuário para outra página do site</li>
+            <li>iniciar download de arquivos</li>
+            <li>abrir app como email e telefone</li>
+        </ul>
+
+        <h2>Conhecendo elemento (a)</h2>
+        <p>O elemento usado para criar links é a tag a(anchor) </p>
+
+        <p>href - hypertext reference</p>
+
+        <h3>navegação externa</h3>
+
+        <a href="https://ff.garena.com/pt/" target="_blank">Acesse o site do google</a>
+
+        <h3>explorando mais ideias com o elemento de link</h3>
+
+        <h3>navegação interna</h3>
+        <a href="04-Imagens.html" target="_blank">Saiba mais sobre imagens</a>
+
+        <p>target - define onde o conteúdo do link será aberto quando o usuário clicar nele</p>
+
+
+        <ul>
+            <li><strong>self</strong>: valor padrão do mavegador. indica que o site será aberto na mesa aba</li>
+            <li><strong>_blank</strong>: abre o link em uma nova aba dependendo do navegador</li>
+            <li><strong>_parent</strong>: usamos quando a página está dentro de um <code>frame/iframe<code>, ou seja, o link abre o frame no pai</li>
+                <li><strong>_top</strong>: abre o link ocupando a janela do navegador, saindo de todos os frames.</li>
+        </ul>
+
+
+        <h3>navegação interna</h3>
+        <p>obs: sempre que a navegação apontar para um site externo, usa o protocólo HTTPS. Caso seja local, usa o nome do arquivo</p>
+
+        <p>Sempre que for navegar para dentro do seu site, ele deve abrir na msm aba.</p>
+
+        <hr>
+
+        <h2>explorando mais ideias com o elemento de link</h2>
+        <h3>usando o elemento do link para o download</h3>
+
+        <a href ="assets/neymar-imagem.jpg" download=
+         >Baixe a imagem clicando aqui</a>
+
+         <!-- br - break row - quebra de linha -->
+         <br>
+        <a href="assets/neymar-imagem.jpg" download="neymar">  baixe aqui  </a>
+
+
+       <h3>Acessando aplicativos</h3>
+        <p>Acessando/abrindo email</p>
+        <p>
+            <!-- mail/to - ''correio/para'' -->
+           <a href="mailto:mayconvictor555@gmail.com" >Email: mayconvictor555@gmail.com</a>
+        </p>
+
+            <p>Acessando/abrindo o telefone</p>
+
+        <p>
+            <a href="tel:+5511961615412">Celular: (11) 96161-5412</a>
+        </p>
+
+            <p>
+                <a href="https://wa.me/5511961615412" target="_blank"> Whatsapp</a>
+            </p>
+            <hr>
+
+            <a href="">Elemento 1</a>
+            <br>
+            <a href="">Elemento 2</a>
+
+            <p>A tag <code>(a)</code> é um elemento do tipo <strong>inline</strong> </p>
+
+            <a href="https://unsplash.com"> <img src="assets/neymar-imagem.jpg" alt="Neymar no Santos 2011" height="100" width="100"> </a>
+
+        
+
+    </body>
+
+
+</html>

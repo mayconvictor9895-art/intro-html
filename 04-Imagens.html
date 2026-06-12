@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conhecendo Imagens HTML</title>
+
+</head>
+
+    <body>
+    
+        <h1>Conhecendo o elemento de imagem</h1>
+<hr>
+
+        <h2>Sobre as imagens</h2>
+        <p>Trabalhar com imagens no <abbr title="HyperText Markup Language">HTML</abbr> envolve muito mais que apenas colocar uma foto na página.</p>
+        <p>Existem varias formas, tenicas e recursos para exibir, organizar, otimizar e adaptar para diferentes dispositivos.</p>
+
+        <h3>Formatos mais comuns de imagens</h3>
+
+        <ul>
+            <li><strong>JPEG/JPG</strong>: Fotos e imagens compactadas</li>
+            <li><strong>PNG</strong>: Suporta transparência</li>
+            <li><strong>WEBp</strong>: Formato moderno e leve (tambem suporta a transparencia)</li>
+            <li><strong>GIF</strong>: Animações simples</li>
+            <li><strong>Avif</strong>: Excelente qualidade com tamanho pequeno</li>
+        </ul>
+
+<hr>
+        <h2>Sobre o elemento img</h2>
+        <p>A forma mais comum de inserir imagens no HTML é usando a tag <code>img</code></p>
+
+        <h3>Exemplo prático</h3>
+        <p>Trabalhando com links externos</p>
+
+        <img src="https://images.unsplash.com/photo-1778003276108-a11e40051b7a?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid" alt="Criança com a mão erguida sobre um buraco redondo com luz de fora." height="300" width="250">
+
+        <p>SRC - Atributo responsável pelo caminho da imagem, ou seja, define onde está a imagem.</p>
+
+        <hr>
+        <h4>Trabalhando com recursos/imagens locais.</h4>
+
+        <img src="assets/prédios-foto.jpg"  alt="Arranha-céu Taipei 101. " height="200" width="250">
+
+        <p>ALT(alternative) - é o texto alternativo     que será apresentado caso a imagem não carregue.</p>
+        <p>O atributo alt é <strong>MUITO IMPORTANTE</strong>:</p>
+
+        <ul>
+            <li>Acessibilidade</li>
+            <li>Leitores de tela</li>
+            <li>SEO</li>
+            <li>Fallback</li>
+        </ul>
+
+        <hr>
+        <h4>Ajustando o tamanho das imagens</h4>
+
+        <img src="assets/neymar-imagem.jpg" alt="Neymar no Santos 2011 no uniforme branco."
+        height="200" width="200"
+        >
+
+        <p>HEIGHT - O atributo Height serve para ajustar o tamanho da altura da imagem.</p>
+
+        <p>WIDTH - O atributo WIdth serve para ajustar o tamanho da largura da imagem.</p>
+
+        <!-- Os pixels (px) são uma unidade de medida usada para definir tamanhos e espaçamentos na interface. -->
+
+        <hr>
+        
+        <h2> Trabalhando com imagens responsivas</h2>
+
+        <p>Picture - O <code>picture</code> é um elemento do <abbr title="Hypertext Markup ">HTML</abbr> usado para imagens <em>responsiva e adaptativas.</em></p>
+        <p>Essa tag permite o seguinte:</p>
+
+        <ul>
+            <li>Trocar a imagem conforme o <em>tamanho da tela</em></li>
+            <li>Melhorar a perfomance</li>
+            <li>Carregar imagens diferentes para mobile, tablet e desktop</li>
+    
+        </ul>
+        
+
+        <picture>
+            
+            <source srcset="assets/mao-pedra-mobile.jpg" media="(max-width: 600px)" type="image/jpg">
+            <source srcset="mao-pedra-tablet.jpg" media="(max-width: 400px)" type="image/jpg">
+            
+            <!-- img como fallback - o fallback é basicamente um plano B, ou seja, algo que entra em ação quando a opção não funciona. -->
+
+            <img src="assets/mao-pedra-desktop.jpg" alt="Concha na mão" height="800" width="800">
+
+        </picture>
+
+        <p>srcset - serve pra oferecer multiplas versões de uma mídia e deixar o navegador escolher a mais adequada conforme tamanho da tela, formato suportado, largura disponivel, perfomance.</p>
+
+    </body>
+
+</html>
